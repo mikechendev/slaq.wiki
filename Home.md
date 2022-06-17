@@ -3,8 +3,8 @@ Welcome to the slaq wiki!
 # SlaQ Design Docs
 
 * [MVP list](https://github.com/mikechendev/slaq/wiki/MVP-list)
-* [Schema]
-* [Route]
+* [Schema](https://github.com/mikechendev/slaq/wiki/Schema)
+* [Route](https://github.com/mikechendev/slaq/wiki/Route)
 * [Sample State]
 * [Component Hierarchy]
-* [Wireframes]
+* [Wireframes](https://github.com/mikechendev/slaq/wiki/Wireframes)
