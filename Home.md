@@ -5,6 +5,6 @@ Welcome to the slaq wiki!
 * [MVP list](https://github.com/mikechendev/slaq/wiki/MVP-list)
 * [Schema](https://github.com/mikechendev/slaq/wiki/Schema)
 * [Route](https://github.com/mikechendev/slaq/wiki/Route)
-* [Sample State]
-* [Component Hierarchy]
+* [Sample State](https://github.com/mikechendev/slaq/wiki/Sample-State)
+* [Component Hierarchy](https://github.com/mikechendev/slaq/wiki/Component-Hierarchy)
 * [Wireframes](https://github.com/mikechendev/slaq/wiki/Wireframes)
